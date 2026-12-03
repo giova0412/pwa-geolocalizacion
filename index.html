@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d9488">
+  <title>GeoPWA UTXJ</title>
+
+  <!-- Manifest de la PWA -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png" type="image/png">
+
+  <!-- Leaflet.js: hoja de estilos -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>📍 GeoPWA UTXJ</h1>
+    <span id="estado-red" class="red">En línea</span>
+  </header>
+
+  <main>
+    <!-- Paso 3: botones, coordenadas y contenedor del mapa -->
+    <section class="tarjeta">
+      <div class="botones">
+        <button id="btn-ubicar" class="btn verde">Obtener Ubicación</button>
+        <button id="btn-rastrear" class="btn oscuro">Iniciar rastreo</button>
+        <button id="btn-vibrar" class="btn naranja">Probar vibración</button>
+      </div>
+
+      <ul class="datos">
+        <li><span>Coordenadas</span> <b id="coordenadas">Esperando coordenadas...</b></li>
+        <li><span>Precisión</span> <b id="precision">—</b></li>
+        <li><span>Destino</span> <b id="destino">Haz clic en el mapa</b></li>
+        <li><span>Distancia</span> <b id="distancia">—</b></li>
+      </ul>
+
+      <p id="estado" class="estado" role="status" aria-live="polite"></p>
+    </section>
+
+    <div id="mapa"></div>
+  </main>
+
+  <footer>Semana 13 · Acceso al Dispositivo en PWA · UTXJ</footer>
+
+  <!-- Leaflet.js: script -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>

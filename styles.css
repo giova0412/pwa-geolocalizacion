@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+/* Encabezado */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  background: #0f172a;
+  color: #fff;
+  border-bottom: 4px solid #0d9488;
+}
+
+header h1 {
+  font-size: 1.3rem;
+}
+
+.red {
+  font-size: 0.8rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 20px;
+  background: #0d9488;
+}
+
+.red.offline {
+  background: #dc2626;
+}
+
+/* Contenido */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.tarjeta {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Botones */
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  flex: 1;
+  min-width: 150px;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.verde { background: #0d9488; }
+.oscuro { background: #0f172a; }
+.naranja { background: #ea580c; }
+.oscuro.activo { background: #dc2626; }
+
+/* Datos */
+.datos {
+  list-style: none;
+}
+
+.datos li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.95rem;
+}
+
+.datos li:last-child {
+  border-bottom: none;
+}
+
+.datos span {
+  color: #64748b;
+}
+
+.datos b {
+  text-align: right;
+}
+
+.estado {
+  margin-top: 0.75rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.estado:empty {
+  display: none;
+}
+
+.estado.ok { color: #0f766e; }
+.estado.error { color: #dc2626; }
+
+/* Mapa */
+#mapa {
+  height: 60vh;
+  min-height: 300px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: #e2e8f0;
+  z-index: 0;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #64748b;
+  padding: 1rem;
+}
